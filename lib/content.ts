@@ -381,8 +381,8 @@ export const contact = {
   title: "Let’s Talk About Your Project",
   email: "info@grambyte.ca",
   phone: {
-    display: "416-828-6764",
-    href: "tel:+14168286764",
+    display: "416-414-6466",
+    href: "tel:+14164146466",
   },
   intro:
     "Contact GramByte Technologies Inc. for websites, cybersecurity support and awareness training, cloud setup, branding, and business technology services.",
